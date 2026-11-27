@@ -1,8 +1,14 @@
 SPDX-License-Identifier: MIT
+<!-- License: MIT — see the full text below. -->
 
 MIT License
 
-Copyright (c) 2026 GMXUFkcGLxeZdXPXwWayD26saBevTgxRcj4MUEvap3iK
+Copyright (c) 2026 news-26-b152-numbers (wallet GMXUFkcGLxeZdXPXwWayD26saBevTgxRcj4MUEvap3iK)
+
+This license covers the entry code (gen.py, main.py) and this text; the
+rendered image entry.png is produced by that code under the same terms.
+V149 revises only the map-pin display offsets in gen.py (leader lines so all
+13 pins stay readable); the license terms are unchanged.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -21,3 +27,4 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+<!-- Revised V149, 27 Nov 2026: map pin display offsets in gen.py; license terms unchanged. -->
